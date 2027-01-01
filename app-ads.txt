@@ -4,6 +4,10 @@ OWNERDOMAIN=koroscalista.github.io
 # Google AdMob
 google.com, pub-2043752344212611, DIRECT, f08c47fec0942fa0
 
+# Liftoff (Vungle)
+vungle.com, 6b37b4992a6924a54a760300, DIRECT, c107d686becd2d77
+liftoff.ai, 6b37b4992a6924a54a760300, DIRECT, c107d686becd2d77
+
 # ironSource Ads
 ironsrc.com, 714365, DIRECT
 media.net, 8CUH2L333, RESELLER
